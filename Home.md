@@ -1,1 +1,5 @@
-Welcome to the project_m wiki!
+# Project M WiKi
+
+## Documents
+
+[Technical Specs](https://github.com/Provenance-Emu/project_m/wiki/Tech-Specs)
