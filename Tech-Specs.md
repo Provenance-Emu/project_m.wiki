@@ -19,3 +19,4 @@ Project M is a project to link generic Bluetooth &amp; USB gamepads to an iOS de
 
 _Optional_
 - [ ] Support standard 3.5mm headphones via Bluetooth or Lightning connection
+- [ ] Use On-Board screen and buttons to configure board and display debug info.
